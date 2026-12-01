@@ -1,67 +1,15 @@
 [
   {
-    "sym": "INDUSTOWER",
-    "name": "Indus Towers",
-    "ind": "Telecom",
-    "triggerDate": "2026-10-29",
-    "triggerPrice": 384,
-    "maxPrice": 397.5,
-    "currentPrice": 377.65,
-    "volRatioAtTrigger": 0.73,
-    "rsRatingAtTrigger": 52,
-    "gainPct": -1.65,
-    "maxGainPct": 3.52
-  },
-  {
-    "sym": "CUB",
-    "name": "City Union Bank",
-    "ind": "Financial Services",
-    "triggerDate": "2026-10-29",
-    "triggerPrice": 226.9,
-    "maxPrice": 248.8,
-    "currentPrice": 233.1,
-    "volRatioAtTrigger": 3.12,
-    "rsRatingAtTrigger": 68,
-    "gainPct": 2.73,
-    "maxGainPct": 9.65
-  },
-  {
-    "sym": "THYROCARE",
-    "name": "Thyrocare Tech",
-    "ind": "Healthcare",
-    "triggerDate": "2026-10-29",
-    "triggerPrice": 515.5,
-    "maxPrice": 542.2,
-    "currentPrice": 520.6,
-    "volRatioAtTrigger": 2.91,
-    "rsRatingAtTrigger": 48,
-    "gainPct": 0.99,
-    "maxGainPct": 5.18
-  },
-  {
-    "sym": "PIDILITIND",
-    "name": "Pidilite",
-    "ind": "Chemicals",
-    "triggerDate": "2026-10-30",
-    "triggerPrice": 1461.6,
-    "maxPrice": 1620,
-    "currentPrice": 1594.8,
-    "volRatioAtTrigger": 1.02,
-    "rsRatingAtTrigger": 43,
-    "gainPct": 9.11,
-    "maxGainPct": 10.84
-  },
-  {
     "sym": "PATANJALI",
     "name": "Patanjali Foods",
     "ind": "FMCG",
     "triggerDate": "2026-11-02",
     "triggerPrice": 369,
     "maxPrice": 430.8,
-    "currentPrice": 400.35,
+    "currentPrice": 395.35,
     "volRatioAtTrigger": 1.17,
     "rsRatingAtTrigger": 61,
-    "gainPct": 8.5,
+    "gainPct": 7.14,
     "maxGainPct": 16.75
   },
   {
@@ -70,12 +18,12 @@
     "ind": "FMCG",
     "triggerDate": "2026-11-02",
     "triggerPrice": 1023.05,
-    "maxPrice": 1033.8,
-    "currentPrice": 1033.8,
+    "maxPrice": 1050,
+    "currentPrice": 1050,
     "volRatioAtTrigger": 0.32,
     "rsRatingAtTrigger": 42,
-    "gainPct": 1.05,
-    "maxGainPct": 1.05
+    "gainPct": 2.63,
+    "maxGainPct": 2.63
   },
   {
     "sym": "CHAMBLFERT",
@@ -84,10 +32,10 @@
     "triggerDate": "2026-11-03",
     "triggerPrice": 381.7,
     "maxPrice": 394.15,
-    "currentPrice": 374.25,
+    "currentPrice": 365.1,
     "volRatioAtTrigger": 2.07,
     "rsRatingAtTrigger": 39,
-    "gainPct": -1.95,
+    "gainPct": -4.35,
     "maxGainPct": 3.26
   },
   {
@@ -97,10 +45,10 @@
     "triggerDate": "2026-11-04",
     "triggerPrice": 383.9,
     "maxPrice": 430.8,
-    "currentPrice": 400.35,
+    "currentPrice": 395.35,
     "volRatioAtTrigger": 0.84,
     "rsRatingAtTrigger": 56,
-    "gainPct": 4.28,
+    "gainPct": 2.98,
     "maxGainPct": 12.22
   },
   {
@@ -110,10 +58,10 @@
     "triggerDate": "2026-11-04",
     "triggerPrice": 394.15,
     "maxPrice": 394.15,
-    "currentPrice": 374.25,
+    "currentPrice": 365.1,
     "volRatioAtTrigger": 1.51,
     "rsRatingAtTrigger": 38,
-    "gainPct": -5.05,
+    "gainPct": -7.37,
     "maxGainPct": 0
   },
   {
@@ -122,12 +70,12 @@
     "ind": "Healthcare",
     "triggerDate": "2026-11-04",
     "triggerPrice": 27120,
-    "maxPrice": 27300,
-    "currentPrice": 27145,
+    "maxPrice": 27415,
+    "currentPrice": 27415,
     "volRatioAtTrigger": 3.82,
     "rsRatingAtTrigger": 62,
-    "gainPct": 0.09,
-    "maxGainPct": 0.66
+    "gainPct": 1.09,
+    "maxGainPct": 1.09
   },
   {
     "sym": "HDFCAMC",
@@ -136,10 +84,10 @@
     "triggerDate": "2026-11-05",
     "triggerPrice": 2640,
     "maxPrice": 2730,
-    "currentPrice": 2706,
+    "currentPrice": 2665.8,
     "volRatioAtTrigger": 2.83,
     "rsRatingAtTrigger": 66,
-    "gainPct": 2.5,
+    "gainPct": 0.98,
     "maxGainPct": 3.41
   },
   {
@@ -149,10 +97,10 @@
     "triggerDate": "2026-11-05",
     "triggerPrice": 1553.6,
     "maxPrice": 1620,
-    "currentPrice": 1594.8,
+    "currentPrice": 1588.2,
     "volRatioAtTrigger": 1.14,
     "rsRatingAtTrigger": 41,
-    "gainPct": 2.65,
+    "gainPct": 2.23,
     "maxGainPct": 4.27
   },
   {
@@ -162,10 +110,10 @@
     "triggerDate": "2026-11-05",
     "triggerPrice": 1095,
     "maxPrice": 1240.25,
-    "currentPrice": 1222.15,
+    "currentPrice": 1233.5,
     "volRatioAtTrigger": 3.03,
     "rsRatingAtTrigger": 77,
-    "gainPct": 11.61,
+    "gainPct": 12.65,
     "maxGainPct": 13.26
   },
   {
@@ -175,10 +123,10 @@
     "triggerDate": "2026-11-11",
     "triggerPrice": 2715,
     "maxPrice": 2730,
-    "currentPrice": 2706,
+    "currentPrice": 2665.8,
     "volRatioAtTrigger": 1.22,
     "rsRatingAtTrigger": 58,
-    "gainPct": -0.33,
+    "gainPct": -1.81,
     "maxGainPct": 0.55
   },
   {
@@ -188,10 +136,10 @@
     "triggerDate": "2026-11-13",
     "triggerPrice": 173.59,
     "maxPrice": 178.5,
-    "currentPrice": 178.5,
+    "currentPrice": 171.74,
     "volRatioAtTrigger": 3.35,
     "rsRatingAtTrigger": 76,
-    "gainPct": 2.83,
+    "gainPct": -1.07,
     "maxGainPct": 2.83
   },
   {
@@ -201,10 +149,10 @@
     "triggerDate": "2026-11-16",
     "triggerPrice": 223.45,
     "maxPrice": 228.4,
-    "currentPrice": 211.14,
+    "currentPrice": 208.98,
     "volRatioAtTrigger": 3.11,
     "rsRatingAtTrigger": 46,
-    "gainPct": -5.51,
+    "gainPct": -6.48,
     "maxGainPct": 2.22
   },
   {
@@ -214,10 +162,10 @@
     "triggerDate": "2026-11-17",
     "triggerPrice": 404.8,
     "maxPrice": 407.05,
-    "currentPrice": 400.35,
+    "currentPrice": 395.35,
     "volRatioAtTrigger": 0.23,
     "rsRatingAtTrigger": 52,
-    "gainPct": -1.1,
+    "gainPct": -2.33,
     "maxGainPct": 0.56
   },
   {
@@ -226,12 +174,12 @@
     "ind": "Realty",
     "triggerDate": "2026-11-17",
     "triggerPrice": 835.6,
-    "maxPrice": 859.85,
-    "currentPrice": 846.25,
+    "maxPrice": 871.85,
+    "currentPrice": 871.85,
     "volRatioAtTrigger": 4.27,
     "rsRatingAtTrigger": 67,
-    "gainPct": 1.27,
-    "maxGainPct": 2.9
+    "gainPct": 4.34,
+    "maxGainPct": 4.34
   },
   {
     "sym": "GPPL",
@@ -240,10 +188,10 @@
     "triggerDate": "2026-11-18",
     "triggerPrice": 174.72,
     "maxPrice": 178.5,
-    "currentPrice": 178.5,
+    "currentPrice": 171.74,
     "volRatioAtTrigger": 1.77,
     "rsRatingAtTrigger": 72,
-    "gainPct": 2.16,
+    "gainPct": -1.71,
     "maxGainPct": 2.16
   },
   {
@@ -253,10 +201,10 @@
     "triggerDate": "2026-11-19",
     "triggerPrice": 228.4,
     "maxPrice": 228.4,
-    "currentPrice": 211.14,
+    "currentPrice": 208.98,
     "volRatioAtTrigger": 3.81,
     "rsRatingAtTrigger": 45,
-    "gainPct": -7.56,
+    "gainPct": -8.5,
     "maxGainPct": 0
   },
   {
@@ -266,10 +214,10 @@
     "triggerDate": "2026-11-20",
     "triggerPrice": 14011,
     "maxPrice": 14200,
-    "currentPrice": 13765,
+    "currentPrice": 13914,
     "volRatioAtTrigger": 2.64,
     "rsRatingAtTrigger": 64,
-    "gainPct": -1.76,
+    "gainPct": -0.69,
     "maxGainPct": 1.35
   },
   {
@@ -279,10 +227,10 @@
     "triggerDate": "2026-11-20",
     "triggerPrice": 1620,
     "maxPrice": 1620,
-    "currentPrice": 1594.8,
+    "currentPrice": 1588.2,
     "volRatioAtTrigger": 1.25,
     "rsRatingAtTrigger": 53,
-    "gainPct": -1.56,
+    "gainPct": -1.96,
     "maxGainPct": 0
   },
   {
@@ -292,10 +240,10 @@
     "triggerDate": "2026-11-20",
     "triggerPrice": 248.8,
     "maxPrice": 248.8,
-    "currentPrice": 233.1,
+    "currentPrice": 233.6,
     "volRatioAtTrigger": 5.36,
     "rsRatingAtTrigger": 75,
-    "gainPct": -6.31,
+    "gainPct": -6.11,
     "maxGainPct": 0
   },
   {
@@ -305,8 +253,8 @@
     "triggerDate": "2026-11-23",
     "triggerPrice": 1777.5,
     "maxPrice": 1854.7,
-    "currentPrice": 1813.9,
-    "gainPct": 2.05,
+    "currentPrice": 919,
+    "gainPct": -48.3,
     "maxGainPct": 4.34,
     "volRatioAtTrigger": 1.35,
     "rsRatingAtTrigger": 72
@@ -317,10 +265,10 @@
     "ind": "Services",
     "triggerDate": "2026-11-23",
     "triggerPrice": 50.81,
-    "maxPrice": 50.98,
-    "currentPrice": 50.98,
-    "gainPct": 0.33,
-    "maxGainPct": 0.33,
+    "maxPrice": 51.46,
+    "currentPrice": 51.46,
+    "gainPct": 1.28,
+    "maxGainPct": 1.28,
     "volRatioAtTrigger": 0.41,
     "rsRatingAtTrigger": 18
   },
@@ -331,10 +279,10 @@
     "triggerDate": "2026-11-25",
     "triggerPrice": 5751.5,
     "maxPrice": 5789,
-    "currentPrice": 5701,
+    "currentPrice": 5579,
     "volRatioAtTrigger": 1.73,
     "rsRatingAtTrigger": 62,
-    "gainPct": -0.88,
+    "gainPct": -3,
     "maxGainPct": 0.65
   },
   {
@@ -344,10 +292,10 @@
     "triggerDate": "2026-11-25",
     "triggerPrice": 1616.9,
     "maxPrice": 1616.9,
-    "currentPrice": 1594.8,
+    "currentPrice": 1588.2,
     "volRatioAtTrigger": 0.93,
     "rsRatingAtTrigger": 49,
-    "gainPct": -1.37,
+    "gainPct": -1.78,
     "maxGainPct": 0
   },
   {
@@ -357,10 +305,10 @@
     "triggerDate": "2026-11-26",
     "triggerPrice": 178.28,
     "maxPrice": 178.5,
-    "currentPrice": 178.5,
+    "currentPrice": 171.74,
     "volRatioAtTrigger": 0.85,
     "rsRatingAtTrigger": 64,
-    "gainPct": 0.12,
+    "gainPct": -3.67,
     "maxGainPct": 0.12
   },
   {
@@ -370,10 +318,23 @@
     "triggerDate": "2026-11-13",
     "triggerPrice": 1079,
     "maxPrice": 1155,
-    "currentPrice": 1155,
-    "gainPct": 7.04,
+    "currentPrice": 1130.2,
+    "gainPct": 4.75,
     "maxGainPct": 7.04,
     "volRatioAtTrigger": 0.47,
     "rsRatingAtTrigger": 57
+  },
+  {
+    "sym": "TATACONSUM",
+    "name": "Tata Consumer",
+    "ind": "FMCG",
+    "triggerDate": "2026-11-30",
+    "triggerPrice": 1130.2,
+    "maxPrice": 1130.2,
+    "currentPrice": 1130.2,
+    "volRatioAtTrigger": 0.33,
+    "rsRatingAtTrigger": 67,
+    "gainPct": 0,
+    "maxGainPct": 0
   }
 ]

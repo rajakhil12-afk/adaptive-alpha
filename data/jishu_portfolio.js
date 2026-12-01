@@ -2,20 +2,20 @@ window.STATIC_JISHU_PORTFOLIO = {
   "bot_name": "Jishu",
   "version": "3.0.0",
   "created_at": "2026-10-01T09:15:00.000Z",
-  "last_updated": "2026-11-27T22:39:17.042Z",
+  "last_updated": "2026-12-01T04:37:27.073Z",
   "account": {
     "initial_capital": 1000000,
-    "cash": 528781.9766249999,
-    "invested_capital": 446542.75,
-    "total_equity": 1014807.08,
-    "realized_pnl": -24364.27493749999,
-    "unrealized_pnl": 39482.35,
+    "cash": 624614.3362499999,
+    "invested_capital": 344659,
+    "total_equity": 1019837.34,
+    "realized_pnl": -30543.015312499992,
+    "unrealized_pnl": 50564,
     "win_rate": 0,
-    "total_trades": 4,
+    "total_trades": 5,
     "winning_trades": 0,
-    "losing_trades": 4,
-    "total_costs": 780.423375,
-    "market_value": 486025.1
+    "losing_trades": 5,
+    "total_costs": 900.36375,
+    "market_value": 395223
   },
   "settings": {
     "max_positions": 10,
@@ -36,8 +36,8 @@ window.STATIC_JISHU_PORTFOLIO = {
     "regime": "HEALTHY_EXPANSION",
     "regimeColor": "#10b981",
     "regimeBadgeBg": "rgba(16, 185, 129, 0.18)",
-    "marketScore": 64,
-    "vixLevel": 16.8,
+    "marketScore": 66,
+    "vixLevel": 16.1,
     "vixRegime": "ELEVATED_CHOPPY",
     "fiiNet": -3458.7,
     "diiNet": 2891.32,
@@ -71,9 +71,9 @@ window.STATIC_JISHU_PORTFOLIO = {
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": false,
       "highest_price": 1942.7,
-      "current_price": 1880,
-      "unrealized_pnl": 5936,
-      "unrealized_pnl_pct": 5.975197294250282,
+      "current_price": 1853.9,
+      "unrealized_pnl": 4474.400000000005,
+      "unrealized_pnl_pct": 4.503945885005642,
       "target_3_price": 2042.35,
       "target_3_hit": false
     },
@@ -99,10 +99,10 @@ window.STATIC_JISHU_PORTFOLIO = {
       "smart_money_tier": "⚖️ BALANCED_FLOW",
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
-      "highest_price": 2505,
-      "current_price": 2504.4,
-      "unrealized_pnl": 21811.200000000004,
-      "unrealized_pnl_pct": 22.16585365853659,
+      "highest_price": 2547.2,
+      "current_price": 2547.2,
+      "unrealized_pnl": 23865.59999999999,
+      "unrealized_pnl_pct": 24.253658536585355,
       "target_3_price": 2467.54,
       "target_3_hit": true
     },
@@ -119,7 +119,7 @@ window.STATIC_JISHU_PORTFOLIO = {
       "invested_value": 47200,
       "entry_cost": 59,
       "initial_sl": 43985.7,
-      "current_sl": 47200,
+      "current_sl": 50414.3,
       "risk_per_share": 3214.3,
       "actual_dollar_risk": 3214.3,
       "risk_pct_of_equity": 0.32,
@@ -129,11 +129,11 @@ window.STATIC_JISHU_PORTFOLIO = {
       "smart_money_score": 25,
       "smart_money_tier": "⚠️ DISTRIBUTION_RISK",
       "sl_moved_to_cost": true,
-      "sl_moved_to_t1": false,
-      "highest_price": 52475,
-      "current_price": 49170,
-      "unrealized_pnl": 1970,
-      "unrealized_pnl_pct": 4.173728813559322
+      "sl_moved_to_t1": true,
+      "highest_price": 53660,
+      "current_price": 53660,
+      "unrealized_pnl": 6460,
+      "unrealized_pnl_pct": 13.686440677966102
     },
     {
       "sym": "ICICIBANK",
@@ -159,42 +159,33 @@ window.STATIC_JISHU_PORTFOLIO = {
       "smart_money_tier": "⚖️ BALANCED_FLOW",
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
-      "highest_price": 1640,
-      "current_price": 1593.4,
-      "unrealized_pnl": 11823.000000000007,
-      "unrealized_pnl_pct": 11.856791856791864
-    },
+      "highest_price": 1649.7,
+      "current_price": 1649.7,
+      "unrealized_pnl": 15764.000000000004,
+      "unrealized_pnl_pct": 15.809055809055812
+    }
+  ],
+  "closed_trades": [
     {
       "sym": "KARURVYSYA",
       "name": "Karur Vysya Bank",
       "ind": "Financial Services",
-      "logoid": "karur-vysya-bank",
       "sleeve": "SLEEVE_A",
       "setup_type": "ALPHA_BREAKOUT",
       "entry_date": "2026-11-25",
+      "exit_date": "2026-11-30",
       "entry_price": 378.75,
+      "exit_price": 356.7,
       "qty": 269,
       "invested_value": 101883.75,
-      "entry_cost": 127.35,
-      "initial_sl": 354.1,
-      "current_sl": 354.1,
-      "risk_per_share": 24.65,
-      "actual_dollar_risk": 6630.85,
-      "risk_pct_of_equity": 0.65,
-      "target_1_price": 403.4,
-      "target_2_price": 428.05,
-      "target_3_price": 452.7,
-      "smart_money_score": 62,
-      "smart_money_tier": "🏛️ SMART_MONEY_BUY",
-      "sl_moved_to_cost": false,
-      "sl_moved_to_t1": false,
+      "gross_pnl": -5931.45,
+      "costs": 247.29,
+      "realized_pnl": -6178.74,
+      "return_pct": -6.06,
+      "exit_reason": "SUPERTREND_BREAKDOWN",
       "highest_price": 378.75,
-      "current_price": 371.1,
-      "unrealized_pnl": -2057.849999999994,
-      "unrealized_pnl_pct": -2.019801980198014
-    }
-  ],
-  "closed_trades": [
+      "smart_money_score": 62
+    },
     {
       "sym": "NAZARA",
       "name": "Nazara Technologies",
@@ -508,9 +499,34 @@ window.STATIC_JISHU_PORTFOLIO = {
       "realized_pnl": -24364.27,
       "unrealized_pnl": 39482.35,
       "open_positions_count": 5
+    },
+    {
+      "date": "2026-11-30",
+      "cash": 624614.34,
+      "invested": 344659,
+      "market_value": 395223,
+      "total_equity": 1019837.34,
+      "realized_pnl": -30543.02,
+      "unrealized_pnl": 50564,
+      "open_positions_count": 4
     }
   ],
   "recent_events": [
+    {
+      "timestamp": "2026-12-01T04:37:27.072Z",
+      "type": "TRAILING_SL_TARGET1",
+      "symbol": "BOSCHLTD",
+      "message": "🎯 [JISHU TRAIL] BOSCHLTD hit 1:2 Target (₹53628.60). Stop Loss adjusted to TARGET 1 (₹50414.30 / Profit Locked). Dynamic trailing engaged!"
+    },
+    {
+      "timestamp": "2026-12-01T04:37:27.072Z",
+      "type": "TRADE_EXIT",
+      "symbol": "KARURVYSYA",
+      "reason": "SUPERTREND_BREAKDOWN",
+      "pnl": -6178.740375000003,
+      "return_pct": -6.064500349663223,
+      "message": "🛑 [JISHU STOP LOSS] Closed KARURVYSYA at ₹356.70 | Reason: SUPERTREND_BREAKDOWN | PnL: ₹-6178.74 (-6.06%)"
+    },
     {
       "timestamp": "2026-11-26T22:56:37.103Z",
       "type": "TRAILING_SL_TARGET3",
@@ -678,12 +694,12 @@ window.STATIC_JISHU_PORTFOLIO = {
       "minRsRating": 80,
       "maxHoldingDays": 15,
       "targetPct": 50,
-      "targetCapital": 507403.54,
-      "investedCapital": 446542.75,
-      "availableCapital": 60860.79,
-      "openPositions": 5,
-      "openSlots": 0,
-      "utilizationPct": 88
+      "targetCapital": 509918.67,
+      "investedCapital": 344659,
+      "availableCapital": 165259.67,
+      "openPositions": 4,
+      "openSlots": 1,
+      "utilizationPct": 67.6
     },
     "sleeveB": {
       "id": "SLEEVE_B",
@@ -694,9 +710,9 @@ window.STATIC_JISHU_PORTFOLIO = {
       "minRsRating": 65,
       "maxHoldingDays": 30,
       "targetPct": 30,
-      "targetCapital": 304442.12,
+      "targetCapital": 305951.2,
       "investedCapital": 0,
-      "availableCapital": 304442.12,
+      "availableCapital": 305951.2,
       "openPositions": 0,
       "openSlots": 3,
       "utilizationPct": 0
@@ -708,24 +724,29 @@ window.STATIC_JISHU_PORTFOLIO = {
       "targetAllocPct": 20,
       "maxPositions": 0,
       "targetPct": 20,
-      "targetCapital": 202961.42,
+      "targetCapital": 203967.47,
       "status": "ACTIVE BUFFER"
     }
   },
   "quant_metrics": {
     "profitFactor": 0,
-    "sharpeRatio": 1.49,
-    "sortinoRatio": 2.12,
+    "sharpeRatio": 1.12,
+    "sortinoRatio": 1.59,
     "maxDrawdownPct": 1.36,
     "maxDrawdownValue": 13686.5,
     "payoffRatio": 0,
-    "expectancy": -6091.07,
+    "expectancy": -6108.6,
     "totalGains": 0,
-    "totalLosses": 24364.28,
-    "totalClosedTrades": 4,
+    "totalLosses": 30543.02,
+    "totalClosedTrades": 5,
     "winRatePct": 0
   },
   "quant_recommendations": [
+    {
+      "type": "RISK_ADJUSTMENT",
+      "badge": "⚠️ CAUTION",
+      "text": "Profit factor (0x) is below parity. Recommend tightening RS filter from 75 to 80 and pruning low volume setups."
+    },
     {
       "type": "CAPITAL_HEALTH",
       "badge": "✅ STABLE",
