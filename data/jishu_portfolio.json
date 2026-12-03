@@ -2,20 +2,20 @@
   "bot_name": "Jishu",
   "version": "3.0.0",
   "created_at": "2026-10-01T09:15:00.000Z",
-  "last_updated": "2026-12-02T12:25:01.441Z",
+  "last_updated": "2026-12-03T16:28:49.282Z",
   "account": {
     "initial_capital": 1000000,
-    "cash": 624614.3362499999,
-    "invested_capital": 344659,
-    "total_equity": 1023975.54,
+    "cash": 522370.94156249997,
+    "invested_capital": 446774.75,
+    "total_equity": 1023082.09,
     "realized_pnl": -30543.015312499992,
-    "unrealized_pnl": 54702.2,
+    "unrealized_pnl": 53936.4,
     "win_rate": 0,
     "total_trades": 5,
     "winning_trades": 0,
     "losing_trades": 5,
-    "total_costs": 900.36375,
-    "market_value": 399361.2
+    "total_costs": 1028.0084375,
+    "market_value": 500711.15
   },
   "settings": {
     "max_positions": 10,
@@ -36,8 +36,8 @@
     "regime": "HEALTHY_EXPANSION",
     "regimeColor": "#10b981",
     "regimeBadgeBg": "rgba(16, 185, 129, 0.18)",
-    "marketScore": 62,
-    "vixLevel": 16.1,
+    "marketScore": 64,
+    "vixLevel": 15.3,
     "vixRegime": "ELEVATED_CHOPPY",
     "fiiNet": -3458.7,
     "diiNet": 2891.32,
@@ -71,9 +71,9 @@
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": false,
       "highest_price": 1942.7,
-      "current_price": 1904,
-      "unrealized_pnl": 7280,
-      "unrealized_pnl_pct": 7.328072153325817,
+      "current_price": 1921.9,
+      "unrealized_pnl": 8282.400000000005,
+      "unrealized_pnl_pct": 8.337091319052993,
       "target_3_price": 2042.35,
       "target_3_hit": false
     },
@@ -100,9 +100,9 @@
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
       "highest_price": 2571.4,
-      "current_price": 2571.4,
-      "unrealized_pnl": 25027.200000000004,
-      "unrealized_pnl_pct": 25.43414634146342,
+      "current_price": 2553,
+      "unrealized_pnl": 24144,
+      "unrealized_pnl_pct": 24.536585365853657,
       "target_3_price": 2467.54,
       "target_3_hit": true
     },
@@ -131,9 +131,9 @@
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
       "highest_price": 53810,
-      "current_price": 53810,
-      "unrealized_pnl": 6610,
-      "unrealized_pnl_pct": 14.004237288135593
+      "current_price": 53415,
+      "unrealized_pnl": 6215,
+      "unrealized_pnl_pct": 13.167372881355933
     },
     {
       "sym": "ICICIBANK",
@@ -160,9 +160,38 @@
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
       "highest_price": 1650,
-      "current_price": 1650,
-      "unrealized_pnl": 15785,
-      "unrealized_pnl_pct": 15.83011583011583
+      "current_price": 1643,
+      "unrealized_pnl": 15295,
+      "unrealized_pnl_pct": 15.338715338715339
+    },
+    {
+      "sym": "FSL",
+      "name": "Firstsource Solutions",
+      "ind": "Services",
+      "logoid": "firstsource-solutions",
+      "sleeve": "SLEEVE_A",
+      "setup_type": "ALPHA_BREAKOUT",
+      "entry_date": "2026-12-03",
+      "entry_price": 287.65,
+      "qty": 355,
+      "invested_value": 102115.75,
+      "entry_cost": 127.64,
+      "initial_sl": 272.13,
+      "current_sl": 272.13,
+      "risk_per_share": 15.52,
+      "actual_dollar_risk": 5509.6,
+      "risk_pct_of_equity": 0.54,
+      "target_1_price": 303.17,
+      "target_2_price": 318.69,
+      "target_3_price": 334.21,
+      "smart_money_score": 64,
+      "smart_money_tier": "🏛️ SMART_MONEY_BUY",
+      "sl_moved_to_cost": false,
+      "sl_moved_to_t1": false,
+      "highest_price": 287.65,
+      "current_price": 287.65,
+      "unrealized_pnl": 0,
+      "unrealized_pnl_pct": 0
     }
   ],
   "closed_trades": [
@@ -519,9 +548,33 @@
       "realized_pnl": -30543.02,
       "unrealized_pnl": 54702.2,
       "open_positions_count": 4
+    },
+    {
+      "date": "2026-12-03",
+      "cash": 522370.94,
+      "invested": 446774.75,
+      "market_value": 500711.15,
+      "total_equity": 1023082.09,
+      "realized_pnl": -30543.02,
+      "unrealized_pnl": 53936.4,
+      "open_positions_count": 5
     }
   ],
   "recent_events": [
+    {
+      "timestamp": "2026-12-03T16:28:49.281Z",
+      "type": "BUY_ORDER",
+      "symbol": "FSL",
+      "sleeve": "SLEEVE_A",
+      "entry_price": 287.65,
+      "qty": 355,
+      "smart_money": 64,
+      "target_1": 303.17,
+      "target_2": 318.69,
+      "target_3": 334.21,
+      "sl": 272.13,
+      "message": "🟢 [JISHU BUY] [🚀 SLEEVE_A] FSL @ ₹287.65 | Qty: 355 | Total: ₹102115.75 | Risk: ₹5509.6 (0.54%) | Smart Money: 64/100 (🏛️ SMART_MONEY_BUY) | SL: ₹272.13 | T1: ₹303.17 | T2: ₹318.69 | T3: ₹334.21"
+    },
     {
       "timestamp": "2026-12-01T04:37:27.072Z",
       "type": "TRAILING_SL_TARGET1",
@@ -704,12 +757,12 @@
       "minRsRating": 80,
       "maxHoldingDays": 15,
       "targetPct": 50,
-      "targetCapital": 511987.77,
+      "targetCapital": 511604.87,
       "investedCapital": 344659,
-      "availableCapital": 167328.77,
+      "availableCapital": 64830.119999999995,
       "openPositions": 4,
-      "openSlots": 1,
-      "utilizationPct": 67.3
+      "openSlots": 0,
+      "utilizationPct": 67.4
     },
     "sleeveB": {
       "id": "SLEEVE_B",
@@ -720,9 +773,9 @@
       "minRsRating": 65,
       "maxHoldingDays": 30,
       "targetPct": 30,
-      "targetCapital": 307192.66,
+      "targetCapital": 306962.92,
       "investedCapital": 0,
-      "availableCapital": 307192.66,
+      "availableCapital": 306962.92,
       "openPositions": 0,
       "openSlots": 3,
       "utilizationPct": 0
@@ -734,14 +787,14 @@
       "targetAllocPct": 20,
       "maxPositions": 0,
       "targetPct": 20,
-      "targetCapital": 204795.11,
+      "targetCapital": 204641.95,
       "status": "ACTIVE BUFFER"
     }
   },
   "quant_metrics": {
     "profitFactor": 0,
-    "sharpeRatio": 1.66,
-    "sortinoRatio": 2.38,
+    "sharpeRatio": 2.07,
+    "sortinoRatio": 2.99,
     "maxDrawdownPct": 1.36,
     "maxDrawdownValue": 13686.5,
     "payoffRatio": 0,
