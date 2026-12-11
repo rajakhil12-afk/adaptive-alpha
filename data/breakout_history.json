@@ -1,28 +1,15 @@
 [
   {
-    "sym": "HDFCAMC",
-    "name": "HDFC AMC",
-    "ind": "Financial Services",
-    "triggerDate": "2026-11-11",
-    "triggerPrice": 2715,
-    "maxPrice": 2730,
-    "currentPrice": 2659.2,
-    "volRatioAtTrigger": 1.22,
-    "rsRatingAtTrigger": 58,
-    "gainPct": -2.06,
-    "maxGainPct": 0.55
-  },
-  {
     "sym": "GPPL",
     "name": "Gujarat Pipavav Port",
     "ind": "Services",
     "triggerDate": "2026-11-13",
     "triggerPrice": 173.59,
     "maxPrice": 178.5,
-    "currentPrice": 170.92,
+    "currentPrice": 170.6,
     "volRatioAtTrigger": 3.35,
     "rsRatingAtTrigger": 76,
-    "gainPct": -1.54,
+    "gainPct": -1.72,
     "maxGainPct": 2.83
   },
   {
@@ -32,10 +19,10 @@
     "triggerDate": "2026-11-16",
     "triggerPrice": 223.45,
     "maxPrice": 228.4,
-    "currentPrice": 215.39,
+    "currentPrice": 214.09,
     "volRatioAtTrigger": 3.11,
     "rsRatingAtTrigger": 46,
-    "gainPct": -3.61,
+    "gainPct": -4.19,
     "maxGainPct": 2.22
   },
   {
@@ -45,10 +32,10 @@
     "triggerDate": "2026-11-17",
     "triggerPrice": 404.8,
     "maxPrice": 407.05,
-    "currentPrice": 397,
+    "currentPrice": 392.05,
     "volRatioAtTrigger": 0.23,
     "rsRatingAtTrigger": 52,
-    "gainPct": -1.93,
+    "gainPct": -3.15,
     "maxGainPct": 0.56
   },
   {
@@ -58,10 +45,10 @@
     "triggerDate": "2026-11-17",
     "triggerPrice": 835.6,
     "maxPrice": 913.15,
-    "currentPrice": 913.15,
+    "currentPrice": 885.7,
     "volRatioAtTrigger": 4.27,
     "rsRatingAtTrigger": 67,
-    "gainPct": 9.28,
+    "gainPct": 6,
     "maxGainPct": 9.28
   },
   {
@@ -71,10 +58,10 @@
     "triggerDate": "2026-11-18",
     "triggerPrice": 174.72,
     "maxPrice": 178.5,
-    "currentPrice": 170.92,
+    "currentPrice": 170.6,
     "volRatioAtTrigger": 1.77,
     "rsRatingAtTrigger": 72,
-    "gainPct": -2.17,
+    "gainPct": -2.36,
     "maxGainPct": 2.16
   },
   {
@@ -84,10 +71,10 @@
     "triggerDate": "2026-11-19",
     "triggerPrice": 228.4,
     "maxPrice": 228.4,
-    "currentPrice": 215.39,
+    "currentPrice": 214.09,
     "volRatioAtTrigger": 3.81,
     "rsRatingAtTrigger": 45,
-    "gainPct": -5.7,
+    "gainPct": -6.27,
     "maxGainPct": 0
   },
   {
@@ -97,10 +84,10 @@
     "triggerDate": "2026-11-20",
     "triggerPrice": 14011,
     "maxPrice": 14200,
-    "currentPrice": 13668,
+    "currentPrice": 13719,
     "volRatioAtTrigger": 2.64,
     "rsRatingAtTrigger": 64,
-    "gainPct": -2.45,
+    "gainPct": -2.08,
     "maxGainPct": 1.35
   },
   {
@@ -110,10 +97,10 @@
     "triggerDate": "2026-11-20",
     "triggerPrice": 1620,
     "maxPrice": 1620,
-    "currentPrice": 1601.7,
+    "currentPrice": 1595.6,
     "volRatioAtTrigger": 1.25,
     "rsRatingAtTrigger": 53,
-    "gainPct": -1.13,
+    "gainPct": -1.51,
     "maxGainPct": 0
   },
   {
@@ -123,10 +110,10 @@
     "triggerDate": "2026-11-20",
     "triggerPrice": 248.8,
     "maxPrice": 248.8,
-    "currentPrice": 214.68,
+    "currentPrice": 203.1,
     "volRatioAtTrigger": 5.36,
     "rsRatingAtTrigger": 75,
-    "gainPct": -13.71,
+    "gainPct": -18.37,
     "maxGainPct": 0
   },
   {
@@ -136,8 +123,8 @@
     "triggerDate": "2026-11-23",
     "triggerPrice": 1777.5,
     "maxPrice": 1854.7,
-    "currentPrice": 954.95,
-    "gainPct": -46.28,
+    "currentPrice": 945.7,
+    "gainPct": -46.8,
     "maxGainPct": 4.34,
     "volRatioAtTrigger": 1.35,
     "rsRatingAtTrigger": 72
@@ -149,8 +136,8 @@
     "triggerDate": "2026-11-23",
     "triggerPrice": 50.81,
     "maxPrice": 52.96,
-    "currentPrice": 52.96,
-    "gainPct": 4.23,
+    "currentPrice": 52.08,
+    "gainPct": 2.5,
     "maxGainPct": 4.23,
     "volRatioAtTrigger": 0.41,
     "rsRatingAtTrigger": 18
@@ -162,10 +149,10 @@
     "triggerDate": "2026-11-25",
     "triggerPrice": 5751.5,
     "maxPrice": 5789,
-    "currentPrice": 5455.5,
+    "currentPrice": 5444,
     "volRatioAtTrigger": 1.73,
     "rsRatingAtTrigger": 62,
-    "gainPct": -5.15,
+    "gainPct": -5.35,
     "maxGainPct": 0.65
   },
   {
@@ -175,10 +162,10 @@
     "triggerDate": "2026-11-25",
     "triggerPrice": 1616.9,
     "maxPrice": 1616.9,
-    "currentPrice": 1601.7,
+    "currentPrice": 1595.6,
     "volRatioAtTrigger": 0.93,
     "rsRatingAtTrigger": 49,
-    "gainPct": -0.94,
+    "gainPct": -1.32,
     "maxGainPct": 0
   },
   {
@@ -188,10 +175,10 @@
     "triggerDate": "2026-11-26",
     "triggerPrice": 178.28,
     "maxPrice": 178.5,
-    "currentPrice": 170.92,
+    "currentPrice": 170.6,
     "volRatioAtTrigger": 0.85,
     "rsRatingAtTrigger": 64,
-    "gainPct": -4.13,
+    "gainPct": -4.31,
     "maxGainPct": 0.12
   },
   {
@@ -201,8 +188,8 @@
     "triggerDate": "2026-11-13",
     "triggerPrice": 1079,
     "maxPrice": 1155,
-    "currentPrice": 1138.2,
-    "gainPct": 5.49,
+    "currentPrice": 1139.5,
+    "gainPct": 5.61,
     "maxGainPct": 7.04,
     "volRatioAtTrigger": 0.47,
     "rsRatingAtTrigger": 57
@@ -214,10 +201,10 @@
     "triggerDate": "2026-11-30",
     "triggerPrice": 1130.2,
     "maxPrice": 1154.8,
-    "currentPrice": 1138.2,
+    "currentPrice": 1139.5,
     "volRatioAtTrigger": 0.33,
     "rsRatingAtTrigger": 67,
-    "gainPct": 0.71,
+    "gainPct": 0.82,
     "maxGainPct": 2.18
   },
   {
@@ -227,8 +214,8 @@
     "triggerDate": "2026-12-01",
     "triggerPrice": 53.78,
     "maxPrice": 65.59,
-    "currentPrice": 65.59,
-    "gainPct": 21.96,
+    "currentPrice": 64.28,
+    "gainPct": 19.52,
     "maxGainPct": 21.96,
     "volRatioAtTrigger": 0.34,
     "rsRatingAtTrigger": 35
@@ -240,10 +227,10 @@
     "triggerDate": "2026-12-03",
     "triggerPrice": 2980.1,
     "maxPrice": 2985.1,
-    "currentPrice": 2903.2,
+    "currentPrice": 2875,
     "volRatioAtTrigger": 0.69,
     "rsRatingAtTrigger": 47,
-    "gainPct": -2.58,
+    "gainPct": -3.53,
     "maxGainPct": 0.17
   },
   {
@@ -253,10 +240,10 @@
     "triggerDate": "2026-12-07",
     "triggerPrice": 2985.1,
     "maxPrice": 2985.1,
-    "currentPrice": 2903.2,
+    "currentPrice": 2875,
     "volRatioAtTrigger": 0.55,
     "rsRatingAtTrigger": 48,
-    "gainPct": -2.74,
+    "gainPct": -3.69,
     "maxGainPct": 0
   },
   {
@@ -266,10 +253,10 @@
     "triggerDate": "2026-12-07",
     "triggerPrice": 4503.9,
     "maxPrice": 4589.3,
-    "currentPrice": 4478.6,
+    "currentPrice": 4414.6,
     "volRatioAtTrigger": 2.21,
     "rsRatingAtTrigger": 77,
-    "gainPct": -0.56,
+    "gainPct": -1.98,
     "maxGainPct": 1.9
   },
   {
@@ -279,10 +266,10 @@
     "triggerDate": "2026-12-09",
     "triggerPrice": 52.96,
     "maxPrice": 52.96,
-    "currentPrice": 52.96,
+    "currentPrice": 52.08,
     "volRatioAtTrigger": 3.94,
     "rsRatingAtTrigger": 37,
-    "gainPct": 0,
+    "gainPct": -1.66,
     "maxGainPct": 0
   }
 ]
