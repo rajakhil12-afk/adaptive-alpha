@@ -1,28 +1,15 @@
 [
   {
-    "sym": "GPPL",
-    "name": "Gujarat Pipavav Port",
-    "ind": "Services",
-    "triggerDate": "2026-11-13",
-    "triggerPrice": 173.59,
-    "maxPrice": 178.5,
-    "currentPrice": 169.35,
-    "volRatioAtTrigger": 3.35,
-    "rsRatingAtTrigger": 76,
-    "gainPct": -2.44,
-    "maxGainPct": 2.83
-  },
-  {
     "sym": "GPIL",
     "name": "Godawari Power",
     "ind": "Capital Goods",
     "triggerDate": "2026-11-16",
     "triggerPrice": 223.45,
     "maxPrice": 228.4,
-    "currentPrice": 213.13,
+    "currentPrice": 211.26,
     "volRatioAtTrigger": 3.11,
     "rsRatingAtTrigger": 46,
-    "gainPct": -4.62,
+    "gainPct": -5.46,
     "maxGainPct": 2.22
   },
   {
@@ -32,10 +19,10 @@
     "triggerDate": "2026-11-17",
     "triggerPrice": 404.8,
     "maxPrice": 407.05,
-    "currentPrice": 333.5,
+    "currentPrice": 329.5,
     "volRatioAtTrigger": 0.23,
     "rsRatingAtTrigger": 52,
-    "gainPct": -17.61,
+    "gainPct": -18.6,
     "maxGainPct": 0.56
   },
   {
@@ -45,10 +32,10 @@
     "triggerDate": "2026-11-17",
     "triggerPrice": 835.6,
     "maxPrice": 913.15,
-    "currentPrice": 873.8,
+    "currentPrice": 836.75,
     "volRatioAtTrigger": 4.27,
     "rsRatingAtTrigger": 67,
-    "gainPct": 4.57,
+    "gainPct": 0.14,
     "maxGainPct": 9.28
   },
   {
@@ -58,10 +45,10 @@
     "triggerDate": "2026-11-18",
     "triggerPrice": 174.72,
     "maxPrice": 178.5,
-    "currentPrice": 169.35,
+    "currentPrice": 162.54,
     "volRatioAtTrigger": 1.77,
     "rsRatingAtTrigger": 72,
-    "gainPct": -3.07,
+    "gainPct": -6.97,
     "maxGainPct": 2.16
   },
   {
@@ -71,10 +58,10 @@
     "triggerDate": "2026-11-19",
     "triggerPrice": 228.4,
     "maxPrice": 228.4,
-    "currentPrice": 213.13,
+    "currentPrice": 211.26,
     "volRatioAtTrigger": 3.81,
     "rsRatingAtTrigger": 45,
-    "gainPct": -6.69,
+    "gainPct": -7.5,
     "maxGainPct": 0
   },
   {
@@ -84,10 +71,10 @@
     "triggerDate": "2026-11-20",
     "triggerPrice": 14011,
     "maxPrice": 14200,
-    "currentPrice": 13750,
+    "currentPrice": 13653,
     "volRatioAtTrigger": 2.64,
     "rsRatingAtTrigger": 64,
-    "gainPct": -1.86,
+    "gainPct": -2.56,
     "maxGainPct": 1.35
   },
   {
@@ -97,10 +84,10 @@
     "triggerDate": "2026-11-20",
     "triggerPrice": 1620,
     "maxPrice": 1638,
-    "currentPrice": 1638,
+    "currentPrice": 1636,
     "volRatioAtTrigger": 1.25,
     "rsRatingAtTrigger": 53,
-    "gainPct": 1.11,
+    "gainPct": 0.99,
     "maxGainPct": 1.11
   },
   {
@@ -110,10 +97,10 @@
     "triggerDate": "2026-11-20",
     "triggerPrice": 248.8,
     "maxPrice": 248.8,
-    "currentPrice": 205.2,
+    "currentPrice": 202.12,
     "volRatioAtTrigger": 5.36,
     "rsRatingAtTrigger": 75,
-    "gainPct": -17.52,
+    "gainPct": -18.76,
     "maxGainPct": 0
   },
   {
@@ -123,8 +110,8 @@
     "triggerDate": "2026-11-23",
     "triggerPrice": 1777.5,
     "maxPrice": 1854.7,
-    "currentPrice": 955.5,
-    "gainPct": -46.24,
+    "currentPrice": 958.35,
+    "gainPct": -46.08,
     "maxGainPct": 4.34,
     "volRatioAtTrigger": 1.35,
     "rsRatingAtTrigger": 72
@@ -136,8 +123,8 @@
     "triggerDate": "2026-11-23",
     "triggerPrice": 50.81,
     "maxPrice": 52.96,
-    "currentPrice": 52.03,
-    "gainPct": 2.4,
+    "currentPrice": 50.47,
+    "gainPct": -0.67,
     "maxGainPct": 4.23,
     "volRatioAtTrigger": 0.41,
     "rsRatingAtTrigger": 18
@@ -149,10 +136,10 @@
     "triggerDate": "2026-11-25",
     "triggerPrice": 5751.5,
     "maxPrice": 5789,
-    "currentPrice": 5502.5,
+    "currentPrice": 5352,
     "volRatioAtTrigger": 1.73,
     "rsRatingAtTrigger": 62,
-    "gainPct": -4.33,
+    "gainPct": -6.95,
     "maxGainPct": 0.65
   },
   {
@@ -162,10 +149,10 @@
     "triggerDate": "2026-11-25",
     "triggerPrice": 1616.9,
     "maxPrice": 1638,
-    "currentPrice": 1638,
+    "currentPrice": 1636,
     "volRatioAtTrigger": 0.93,
     "rsRatingAtTrigger": 49,
-    "gainPct": 1.3,
+    "gainPct": 1.18,
     "maxGainPct": 1.3
   },
   {
@@ -175,24 +162,11 @@
     "triggerDate": "2026-11-26",
     "triggerPrice": 178.28,
     "maxPrice": 178.5,
-    "currentPrice": 169.35,
+    "currentPrice": 162.54,
     "volRatioAtTrigger": 0.85,
     "rsRatingAtTrigger": 64,
-    "gainPct": -5.01,
+    "gainPct": -8.83,
     "maxGainPct": 0.12
-  },
-  {
-    "sym": "TATACONSUM",
-    "name": "Tata Consumer",
-    "ind": "FMCG",
-    "triggerDate": "2026-11-13",
-    "triggerPrice": 1079,
-    "maxPrice": 1155,
-    "currentPrice": 1146.1,
-    "gainPct": 6.22,
-    "maxGainPct": 7.04,
-    "volRatioAtTrigger": 0.47,
-    "rsRatingAtTrigger": 57
   },
   {
     "sym": "TATACONSUM",
@@ -201,10 +175,10 @@
     "triggerDate": "2026-11-30",
     "triggerPrice": 1130.2,
     "maxPrice": 1154.8,
-    "currentPrice": 1146.1,
+    "currentPrice": 1144.4,
     "volRatioAtTrigger": 0.33,
     "rsRatingAtTrigger": 67,
-    "gainPct": 1.41,
+    "gainPct": 1.26,
     "maxGainPct": 2.18
   },
   {
@@ -214,8 +188,8 @@
     "triggerDate": "2026-12-01",
     "triggerPrice": 53.78,
     "maxPrice": 65.59,
-    "currentPrice": 65.59,
-    "gainPct": 21.96,
+    "currentPrice": 61.74,
+    "gainPct": 14.8,
     "maxGainPct": 21.96,
     "volRatioAtTrigger": 0.34,
     "rsRatingAtTrigger": 35
@@ -227,10 +201,10 @@
     "triggerDate": "2026-12-03",
     "triggerPrice": 2980.1,
     "maxPrice": 2985.1,
-    "currentPrice": 2884.8,
+    "currentPrice": 2857.8,
     "volRatioAtTrigger": 0.69,
     "rsRatingAtTrigger": 47,
-    "gainPct": -3.2,
+    "gainPct": -4.1,
     "maxGainPct": 0.17
   },
   {
@@ -240,10 +214,10 @@
     "triggerDate": "2026-12-07",
     "triggerPrice": 2985.1,
     "maxPrice": 2985.1,
-    "currentPrice": 2884.8,
+    "currentPrice": 2857.8,
     "volRatioAtTrigger": 0.55,
     "rsRatingAtTrigger": 48,
-    "gainPct": -3.36,
+    "gainPct": -4.26,
     "maxGainPct": 0
   },
   {
@@ -253,10 +227,10 @@
     "triggerDate": "2026-12-07",
     "triggerPrice": 4503.9,
     "maxPrice": 4589.3,
-    "currentPrice": 4449.4,
+    "currentPrice": 4476.1,
     "volRatioAtTrigger": 2.21,
     "rsRatingAtTrigger": 77,
-    "gainPct": -1.21,
+    "gainPct": -0.62,
     "maxGainPct": 1.9
   },
   {
@@ -266,10 +240,10 @@
     "triggerDate": "2026-12-09",
     "triggerPrice": 52.96,
     "maxPrice": 52.96,
-    "currentPrice": 52.03,
+    "currentPrice": 50.47,
     "volRatioAtTrigger": 3.94,
     "rsRatingAtTrigger": 37,
-    "gainPct": -1.76,
+    "gainPct": -4.7,
     "maxGainPct": 0
   },
   {
@@ -279,9 +253,22 @@
     "triggerDate": "2026-12-11",
     "triggerPrice": 1638,
     "maxPrice": 1638,
-    "currentPrice": 1638,
+    "currentPrice": 1636,
     "volRatioAtTrigger": 1.18,
     "rsRatingAtTrigger": 61,
+    "gainPct": -0.12,
+    "maxGainPct": 0
+  },
+  {
+    "sym": "LTTS",
+    "name": "L&T Technology Serv",
+    "ind": "IT",
+    "triggerDate": "2026-12-15",
+    "triggerPrice": 4476.1,
+    "maxPrice": 4476.1,
+    "currentPrice": 4476.1,
+    "volRatioAtTrigger": 0.95,
+    "rsRatingAtTrigger": 72,
     "gainPct": 0,
     "maxGainPct": 0
   }
