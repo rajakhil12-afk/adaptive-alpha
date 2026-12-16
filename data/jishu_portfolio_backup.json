@@ -2,20 +2,20 @@
   "bot_name": "Jishu",
   "version": "3.0.0",
   "created_at": "2026-10-01T09:15:00.000Z",
-  "last_updated": "2026-12-12T07:02:32.678Z",
+  "last_updated": "2026-12-15T11:21:35.735Z",
   "account": {
     "initial_capital": 1000000,
     "cash": 522370.94156249997,
     "invested_capital": 446774.75,
-    "total_equity": 1036917.79,
+    "total_equity": 1038871.09,
     "realized_pnl": -30543.015312499992,
-    "unrealized_pnl": 67772.1,
+    "unrealized_pnl": 69725.4,
     "win_rate": 0,
     "total_trades": 5,
     "winning_trades": 0,
     "losing_trades": 5,
     "total_costs": 1028.0084375,
-    "market_value": 514546.85
+    "market_value": 516500.15
   },
   "settings": {
     "max_positions": 10,
@@ -36,8 +36,8 @@
     "regime": "HEALTHY_EXPANSION",
     "regimeColor": "#10b981",
     "regimeBadgeBg": "rgba(16, 185, 129, 0.18)",
-    "marketScore": 67,
-    "vixLevel": 14.9,
+    "marketScore": 68,
+    "vixLevel": 14.2,
     "vixRegime": "ELEVATED_CHOPPY",
     "fiiNet": -3458.7,
     "diiNet": 2891.32,
@@ -71,9 +71,9 @@
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": false,
       "highest_price": 1942.7,
-      "current_price": 1872.6,
-      "unrealized_pnl": 5521.599999999995,
-      "unrealized_pnl_pct": 5.558060879368653,
+      "current_price": 1837.9,
+      "unrealized_pnl": 3578.400000000005,
+      "unrealized_pnl_pct": 3.602029312288618,
       "target_3_price": 2042.35,
       "target_3_hit": false
     },
@@ -89,7 +89,7 @@
       "qty": 48,
       "invested_value": 98400,
       "initial_sl": 1910.82,
-      "current_sl": 2476.8,
+      "current_sl": 2543.85,
       "risk_per_share": 139.18,
       "actual_dollar_risk": 6680.64,
       "risk_pct_of_equity": 0.67,
@@ -99,10 +99,10 @@
       "smart_money_tier": "⚖️ BALANCED_FLOW",
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
-      "highest_price": 2752,
-      "current_price": 2724,
-      "unrealized_pnl": 32352,
-      "unrealized_pnl_pct": 32.87804878048781,
+      "highest_price": 2826.5,
+      "current_price": 2826.5,
+      "unrealized_pnl": 37272,
+      "unrealized_pnl_pct": 37.8780487804878,
       "target_3_price": 2467.54,
       "target_3_hit": true
     },
@@ -130,10 +130,10 @@
       "smart_money_tier": "⚠️ DISTRIBUTION_RISK",
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
-      "highest_price": 57175,
-      "current_price": 56900,
-      "unrealized_pnl": 9700,
-      "unrealized_pnl_pct": 20.55084745762712,
+      "highest_price": 58000,
+      "current_price": 58000,
+      "unrealized_pnl": 10800,
+      "unrealized_pnl_pct": 22.88135593220339,
       "target_3_hit": true
     },
     {
@@ -161,9 +161,9 @@
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
       "highest_price": 1674,
-      "current_price": 1674,
-      "unrealized_pnl": 17465,
-      "unrealized_pnl_pct": 17.514917514917517
+      "current_price": 1667.5,
+      "unrealized_pnl": 17010,
+      "unrealized_pnl_pct": 17.05861705861706
     },
     {
       "sym": "FSL",
@@ -190,9 +190,9 @@
       "sl_moved_to_cost": false,
       "sl_moved_to_t1": false,
       "highest_price": 297.15,
-      "current_price": 295.35,
-      "unrealized_pnl": 2733.5000000000164,
-      "unrealized_pnl_pct": 2.67686424474189
+      "current_price": 290.65,
+      "unrealized_pnl": 1065,
+      "unrealized_pnl_pct": 1.042934121328003
     }
   ],
   "closed_trades": [
@@ -619,6 +619,16 @@
       "realized_pnl": -30543.02,
       "unrealized_pnl": 67772.1,
       "open_positions_count": 5
+    },
+    {
+      "date": "2026-12-15",
+      "cash": 522370.94,
+      "invested": 446774.75,
+      "market_value": 516500.15,
+      "total_equity": 1038871.09,
+      "realized_pnl": -30543.02,
+      "unrealized_pnl": 69725.4,
+      "open_positions_count": 5
     }
   ],
   "recent_events": [
@@ -824,12 +834,12 @@
       "minRsRating": 80,
       "maxHoldingDays": 15,
       "targetPct": 50,
-      "targetCapital": 518458.9,
+      "targetCapital": 519435.55,
       "investedCapital": 446774.75,
-      "availableCapital": 71684.15,
+      "availableCapital": 72660.8,
       "openPositions": 5,
       "openSlots": 0,
-      "utilizationPct": 86.2
+      "utilizationPct": 86
     },
     "sleeveB": {
       "id": "SLEEVE_B",
@@ -840,9 +850,9 @@
       "minRsRating": 65,
       "maxHoldingDays": 30,
       "targetPct": 30,
-      "targetCapital": 311075.34,
+      "targetCapital": 311661.33,
       "investedCapital": 0,
-      "availableCapital": 311075.34,
+      "availableCapital": 311661.33,
       "openPositions": 0,
       "openSlots": 3,
       "utilizationPct": 0
@@ -854,14 +864,14 @@
       "targetAllocPct": 20,
       "maxPositions": 0,
       "targetPct": 20,
-      "targetCapital": 207383.56,
+      "targetCapital": 207774.22,
       "status": "ACTIVE BUFFER"
     }
   },
   "quant_metrics": {
     "profitFactor": 0,
-    "sharpeRatio": 2.66,
-    "sortinoRatio": 4.15,
+    "sharpeRatio": 2.72,
+    "sortinoRatio": 4.23,
     "maxDrawdownPct": 1.36,
     "maxDrawdownValue": 13686.5,
     "payoffRatio": 0,
