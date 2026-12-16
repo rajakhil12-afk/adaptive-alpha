@@ -2,20 +2,20 @@ window.STATIC_JISHU_PORTFOLIO = {
   "bot_name": "Jishu",
   "version": "3.0.0",
   "created_at": "2026-10-01T09:15:00.000Z",
-  "last_updated": "2026-12-16T06:57:59.582Z",
+  "last_updated": "2026-12-16T22:10:02.369Z",
   "account": {
     "initial_capital": 1000000,
     "cash": 522370.94156249997,
     "invested_capital": 446774.75,
-    "total_equity": 1034050.99,
+    "total_equity": 1031801.39,
     "realized_pnl": -30543.015312499992,
-    "unrealized_pnl": 64905.3,
+    "unrealized_pnl": 62655.7,
     "win_rate": 0,
     "total_trades": 5,
     "winning_trades": 0,
     "losing_trades": 5,
     "total_costs": 1028.0084375,
-    "market_value": 511680.05
+    "market_value": 509430.45
   },
   "settings": {
     "max_positions": 10,
@@ -37,7 +37,7 @@ window.STATIC_JISHU_PORTFOLIO = {
     "regimeColor": "#10b981",
     "regimeBadgeBg": "rgba(16, 185, 129, 0.18)",
     "marketScore": 67,
-    "vixLevel": 14.7,
+    "vixLevel": 14.3,
     "vixRegime": "ELEVATED_CHOPPY",
     "fiiNet": -3458.7,
     "diiNet": 2891.32,
@@ -71,9 +71,9 @@ window.STATIC_JISHU_PORTFOLIO = {
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": false,
       "highest_price": 1942.7,
-      "current_price": 1831.4,
-      "unrealized_pnl": 3214.400000000005,
-      "unrealized_pnl_pct": 3.2356257046223273,
+      "current_price": 1837.2,
+      "unrealized_pnl": 3539.2000000000025,
+      "unrealized_pnl_pct": 3.562570462232246,
       "target_3_price": 2042.35,
       "target_3_hit": false
     },
@@ -100,9 +100,9 @@ window.STATIC_JISHU_PORTFOLIO = {
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
       "highest_price": 2826.5,
-      "current_price": 2747.3,
-      "unrealized_pnl": 33470.40000000001,
-      "unrealized_pnl_pct": 34.01463414634147,
+      "current_price": 2662,
+      "unrealized_pnl": 29376,
+      "unrealized_pnl_pct": 29.853658536585364,
       "target_3_price": 2467.54,
       "target_3_hit": true
     },
@@ -130,10 +130,10 @@ window.STATIC_JISHU_PORTFOLIO = {
       "smart_money_tier": "⚠️ DISTRIBUTION_RISK",
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
-      "highest_price": 58000,
-      "current_price": 57520,
-      "unrealized_pnl": 10320,
-      "unrealized_pnl_pct": 21.864406779661017,
+      "highest_price": 58100,
+      "current_price": 58100,
+      "unrealized_pnl": 10900,
+      "unrealized_pnl_pct": 23.093220338983052,
       "target_3_hit": true
     },
     {
@@ -161,9 +161,9 @@ window.STATIC_JISHU_PORTFOLIO = {
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
       "highest_price": 1674,
-      "current_price": 1643.2,
-      "unrealized_pnl": 15309.000000000004,
-      "unrealized_pnl_pct": 15.352755352755358
+      "current_price": 1633.3,
+      "unrealized_pnl": 14615.999999999996,
+      "unrealized_pnl_pct": 14.657774657774656
     },
     {
       "sym": "FSL",
@@ -189,10 +189,10 @@ window.STATIC_JISHU_PORTFOLIO = {
       "smart_money_tier": "🏛️ SMART_MONEY_BUY",
       "sl_moved_to_cost": false,
       "sl_moved_to_t1": false,
-      "highest_price": 297.15,
-      "current_price": 294.95,
-      "unrealized_pnl": 2591.500000000004,
-      "unrealized_pnl_pct": 2.537806361898144
+      "highest_price": 299.55,
+      "current_price": 299.55,
+      "unrealized_pnl": 4224.500000000012,
+      "unrealized_pnl_pct": 4.136972014601089
     }
   ],
   "closed_trades": [
@@ -629,6 +629,16 @@ window.STATIC_JISHU_PORTFOLIO = {
       "realized_pnl": -30543.02,
       "unrealized_pnl": 64905.3,
       "open_positions_count": 5
+    },
+    {
+      "date": "2026-12-16",
+      "cash": 522370.94,
+      "invested": 446774.75,
+      "market_value": 509430.45,
+      "total_equity": 1031801.39,
+      "realized_pnl": -30543.02,
+      "unrealized_pnl": 62655.7,
+      "open_positions_count": 5
     }
   ],
   "recent_events": [
@@ -834,12 +844,12 @@ window.STATIC_JISHU_PORTFOLIO = {
       "minRsRating": 80,
       "maxHoldingDays": 15,
       "targetPct": 50,
-      "targetCapital": 517025.5,
+      "targetCapital": 515900.7,
       "investedCapital": 446774.75,
-      "availableCapital": 70250.75,
+      "availableCapital": 69125.95,
       "openPositions": 5,
       "openSlots": 0,
-      "utilizationPct": 86.4
+      "utilizationPct": 86.6
     },
     "sleeveB": {
       "id": "SLEEVE_B",
@@ -850,9 +860,9 @@ window.STATIC_JISHU_PORTFOLIO = {
       "minRsRating": 65,
       "maxHoldingDays": 30,
       "targetPct": 30,
-      "targetCapital": 310215.3,
+      "targetCapital": 309540.42,
       "investedCapital": 0,
-      "availableCapital": 310215.3,
+      "availableCapital": 309540.42,
       "openPositions": 0,
       "openSlots": 3,
       "utilizationPct": 0
@@ -864,14 +874,14 @@ window.STATIC_JISHU_PORTFOLIO = {
       "targetAllocPct": 20,
       "maxPositions": 0,
       "targetPct": 20,
-      "targetCapital": 206810.2,
+      "targetCapital": 206360.28,
       "status": "ACTIVE BUFFER"
     }
   },
   "quant_metrics": {
     "profitFactor": 0,
-    "sharpeRatio": 2.83,
-    "sortinoRatio": 4.41,
+    "sharpeRatio": 2.37,
+    "sortinoRatio": 3.67,
     "maxDrawdownPct": 1.36,
     "maxDrawdownValue": 13686.5,
     "payoffRatio": 0,
