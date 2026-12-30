@@ -2,20 +2,20 @@ window.STATIC_JISHU_PORTFOLIO = {
   "bot_name": "Jishu",
   "version": "3.0.0",
   "created_at": "2026-10-01T09:15:00.000Z",
-  "last_updated": "2026-12-29T21:09:53.364Z",
+  "last_updated": "2026-12-30T22:53:36.865Z",
   "account": {
     "initial_capital": 1000000,
-    "cash": 529678.9408750001,
-    "invested_capital": 396520,
-    "total_equity": 976752.54,
-    "realized_pnl": -73428.39974999998,
-    "unrealized_pnl": 50553.6,
-    "win_rate": 22.2,
-    "total_trades": 9,
-    "winning_trades": 2,
+    "cash": 618765.1978750001,
+    "invested_capital": 335132,
+    "total_equity": 962247.2,
+    "realized_pnl": -45683.87774999997,
+    "unrealized_pnl": 8350,
+    "win_rate": 30,
+    "total_trades": 10,
+    "winning_trades": 3,
     "losing_trades": 7,
-    "total_costs": 1750.5591249999998,
-    "market_value": 447073.6
+    "total_costs": 1954.7021249999998,
+    "market_value": 343482
   },
   "settings": {
     "max_positions": 10,
@@ -36,8 +36,8 @@ window.STATIC_JISHU_PORTFOLIO = {
     "regime": "CHOPPY_CONSOLIDATION",
     "regimeColor": "#eab308",
     "regimeBadgeBg": "rgba(234, 179, 8, 0.16)",
-    "marketScore": 58,
-    "vixLevel": 12.9,
+    "marketScore": 55,
+    "vixLevel": 13.1,
     "vixRegime": "CALM_BULL",
     "fiiNet": -3458.7,
     "diiNet": 2891.32,
@@ -48,35 +48,6 @@ window.STATIC_JISHU_PORTFOLIO = {
     "guidance": "⚖️ Selective sideways market. Trade only top RS leaders with volume confirmation (max 6 slots)."
   },
   "open_positions": [
-    {
-      "sym": "LAURUSLABS",
-      "name": "Laurus Labs",
-      "ind": "Healthcare",
-      "logoid": "laurus-labs",
-      "sleeve": "SLEEVE_A",
-      "setup_type": "ALPHA_BREAKOUT",
-      "entry_date": "2026-10-06",
-      "entry_price": 2050,
-      "qty": 48,
-      "invested_value": 98400,
-      "initial_sl": 1910.82,
-      "current_sl": 2624.4,
-      "risk_per_share": 139.18,
-      "actual_dollar_risk": 6680.64,
-      "risk_pct_of_equity": 0.67,
-      "target_1_price": 2189.18,
-      "target_2_price": 2328.36,
-      "smart_money_score": 40,
-      "smart_money_tier": "⚖️ BALANCED_FLOW",
-      "sl_moved_to_cost": true,
-      "sl_moved_to_t1": true,
-      "highest_price": 2916,
-      "current_price": 2871.7,
-      "unrealized_pnl": 39441.59999999999,
-      "unrealized_pnl_pct": 40.08292682926828,
-      "target_3_price": 2467.54,
-      "target_3_hit": true
-    },
     {
       "sym": "ICICIBANK",
       "name": "ICICI Bank",
@@ -102,9 +73,9 @@ window.STATIC_JISHU_PORTFOLIO = {
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
       "highest_price": 1674,
-      "current_price": 1642.1,
-      "unrealized_pnl": 15231.999999999993,
-      "unrealized_pnl_pct": 15.275535275535269
+      "current_price": 1612,
+      "unrealized_pnl": 13125,
+      "unrealized_pnl_pct": 13.162513162513163
     },
     {
       "sym": "ANANDRATHI",
@@ -131,9 +102,9 @@ window.STATIC_JISHU_PORTFOLIO = {
       "sl_moved_to_cost": false,
       "sl_moved_to_t1": false,
       "highest_price": 2540,
-      "current_price": 2485,
-      "unrealized_pnl": -820,
-      "unrealized_pnl_pct": -0.7984031936127743
+      "current_price": 2465,
+      "unrealized_pnl": -1640,
+      "unrealized_pnl_pct": -1.5968063872255487
     },
     {
       "sym": "BOSCHLTD",
@@ -160,12 +131,61 @@ window.STATIC_JISHU_PORTFOLIO = {
       "sl_moved_to_cost": false,
       "sl_moved_to_t1": false,
       "highest_price": 2900,
-      "current_price": 2800,
-      "unrealized_pnl": -3300,
-      "unrealized_pnl_pct": -3.4482758620689653
+      "current_price": 2805,
+      "unrealized_pnl": -3135,
+      "unrealized_pnl_pct": -3.2758620689655173
+    },
+    {
+      "sym": "AUROPHARMA",
+      "name": "Aurobindo Pharma",
+      "ind": "Healthcare",
+      "logoid": "aurobindo",
+      "sleeve": "SLEEVE_A",
+      "setup_type": "ALPHA_BREAKOUT",
+      "entry_date": "2026-12-30",
+      "entry_price": 1948,
+      "qty": 19,
+      "invested_value": 37012,
+      "entry_cost": 46.27,
+      "initial_sl": 1823.4,
+      "current_sl": 1823.4,
+      "risk_per_share": 124.6,
+      "actual_dollar_risk": 2367.4,
+      "risk_pct_of_equity": 0.25,
+      "target_1_price": 2072.6,
+      "target_2_price": 2197.2,
+      "target_3_price": 2321.8,
+      "smart_money_score": 90,
+      "smart_money_tier": "🐋 WHALE_ACCUMULATION",
+      "sl_moved_to_cost": false,
+      "sl_moved_to_t1": false,
+      "highest_price": 1948,
+      "current_price": 1948,
+      "unrealized_pnl": 0,
+      "unrealized_pnl_pct": 0
     }
   ],
   "closed_trades": [
+    {
+      "sym": "LAURUSLABS",
+      "name": "Laurus Labs",
+      "ind": "Healthcare",
+      "sleeve": "SLEEVE_A",
+      "setup_type": "ALPHA_BREAKOUT",
+      "entry_date": "2026-10-06",
+      "exit_date": "2026-12-30",
+      "entry_price": 2050,
+      "exit_price": 2631.3,
+      "qty": 48,
+      "invested_value": 98400,
+      "gross_pnl": 27902.4,
+      "costs": 157.88,
+      "realized_pnl": 27744.52,
+      "return_pct": 28.2,
+      "exit_reason": "SUPERTREND_BREAKDOWN",
+      "highest_price": 2916,
+      "smart_money_score": 40
+    },
     {
       "sym": "INDIGO",
       "name": "IndiGo",
@@ -779,9 +799,42 @@ window.STATIC_JISHU_PORTFOLIO = {
       "realized_pnl": -73428.4,
       "unrealized_pnl": 50553.6,
       "open_positions_count": 4
+    },
+    {
+      "date": "2026-12-30",
+      "cash": 618765.2,
+      "invested": 335132,
+      "market_value": 343482,
+      "total_equity": 962247.2,
+      "realized_pnl": -45683.88,
+      "unrealized_pnl": 8350,
+      "open_positions_count": 4
     }
   ],
   "recent_events": [
+    {
+      "timestamp": "2026-12-30T22:53:36.863Z",
+      "type": "TRADE_EXIT",
+      "symbol": "LAURUSLABS",
+      "reason": "SUPERTREND_BREAKDOWN",
+      "pnl": 27744.522000000008,
+      "return_pct": 28.1956524390244,
+      "message": "🎯 [JISHU TARGET HIT] Closed LAURUSLABS at ₹2631.30 | Reason: SUPERTREND_BREAKDOWN | PnL: ₹27744.52 (28.20%)"
+    },
+    {
+      "timestamp": "2026-12-30T22:53:36.864Z",
+      "type": "BUY_ORDER",
+      "symbol": "AUROPHARMA",
+      "sleeve": "SLEEVE_A",
+      "entry_price": 1948,
+      "qty": 19,
+      "smart_money": 90,
+      "target_1": 2072.6,
+      "target_2": 2197.2,
+      "target_3": 2321.8,
+      "sl": 1823.4,
+      "message": "🟢 [JISHU BUY] [🚀 SLEEVE_A] AUROPHARMA @ ₹1948.00 | Qty: 19 | Total: ₹37012.00 | Risk: ₹2367.4 (0.25%) | Smart Money: 90/100 (🐋 WHALE_ACCUMULATION) | SL: ₹1823.40 | T1: ₹2072.60 | T2: ₹2197.20 | T3: ₹2321.80"
+    },
     {
       "timestamp": "2026-12-24T19:55:55.150Z",
       "type": "TRADE_EXIT",
@@ -1062,12 +1115,12 @@ window.STATIC_JISHU_PORTFOLIO = {
       "minRsRating": 80,
       "maxHoldingDays": 15,
       "targetPct": 35,
-      "targetCapital": 341863.39,
-      "investedCapital": 396520,
-      "availableCapital": 0,
-      "openPositions": 4,
+      "targetCapital": 336802.71,
+      "investedCapital": 298120,
+      "availableCapital": 1670.7099999999991,
+      "openPositions": 3,
       "openSlots": 1,
-      "utilizationPct": 116
+      "utilizationPct": 88.5
     },
     "sleeveB": {
       "id": "SLEEVE_B",
@@ -1078,9 +1131,9 @@ window.STATIC_JISHU_PORTFOLIO = {
       "minRsRating": 65,
       "maxHoldingDays": 30,
       "targetPct": 35,
-      "targetCapital": 341863.39,
+      "targetCapital": 336802.71,
       "investedCapital": 0,
-      "availableCapital": 341863.39,
+      "availableCapital": 336802.71,
       "openPositions": 0,
       "openSlots": 3,
       "utilizationPct": 0
@@ -1092,28 +1145,28 @@ window.STATIC_JISHU_PORTFOLIO = {
       "targetAllocPct": 20,
       "maxPositions": 0,
       "targetPct": 30,
-      "targetCapital": 293025.76,
+      "targetCapital": 288688.04,
       "status": "ACTIVE BUFFER"
     }
   },
   "quant_metrics": {
-    "profitFactor": 0.04,
-    "sharpeRatio": -1.51,
-    "sortinoRatio": -1.65,
+    "profitFactor": 0.4,
+    "sharpeRatio": -1.4,
+    "sortinoRatio": -1.53,
     "maxDrawdownPct": 6.28,
     "maxDrawdownValue": 65314.55,
-    "payoffRatio": 0.14,
-    "expectancy": -8158.72,
-    "totalGains": 3121.95,
+    "payoffRatio": 0.94,
+    "expectancy": -4568.39,
+    "totalGains": 30866.47,
     "totalLosses": 76550.36,
-    "totalClosedTrades": 9,
-    "winRatePct": 22.2
+    "totalClosedTrades": 10,
+    "winRatePct": 30
   },
   "quant_recommendations": [
     {
       "type": "RISK_ADJUSTMENT",
       "badge": "⚠️ CAUTION",
-      "text": "Profit factor (0.04x) is below parity. Recommend tightening RS filter from 75 to 80 and pruning low volume setups."
+      "text": "Profit factor (0.4x) is below parity. Recommend tightening RS filter from 75 to 80 and pruning low volume setups."
     },
     {
       "type": "DRAWDOWN_ALERT",
