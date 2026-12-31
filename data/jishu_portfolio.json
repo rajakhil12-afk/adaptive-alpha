@@ -2,20 +2,20 @@
   "bot_name": "Jishu",
   "version": "3.0.0",
   "created_at": "2026-10-01T09:15:00.000Z",
-  "last_updated": "2026-12-30T22:53:36.865Z",
+  "last_updated": "2026-12-31T20:53:44.161Z",
   "account": {
     "initial_capital": 1000000,
     "cash": 618765.1978750001,
     "invested_capital": 335132,
-    "total_equity": 962247.2,
+    "total_equity": 965265.6,
     "realized_pnl": -45683.87774999997,
-    "unrealized_pnl": 8350,
+    "unrealized_pnl": 11368.4,
     "win_rate": 30,
     "total_trades": 10,
     "winning_trades": 3,
     "losing_trades": 7,
     "total_costs": 1954.7021249999998,
-    "market_value": 343482
+    "market_value": 346500.4
   },
   "settings": {
     "max_positions": 10,
@@ -36,8 +36,8 @@
     "regime": "CHOPPY_CONSOLIDATION",
     "regimeColor": "#eab308",
     "regimeBadgeBg": "rgba(234, 179, 8, 0.16)",
-    "marketScore": 55,
-    "vixLevel": 13.1,
+    "marketScore": 58,
+    "vixLevel": 13.4,
     "vixRegime": "CALM_BULL",
     "fiiNet": -3458.7,
     "diiNet": 2891.32,
@@ -73,9 +73,9 @@
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
       "highest_price": 1674,
-      "current_price": 1612,
-      "unrealized_pnl": 13125,
-      "unrealized_pnl_pct": 13.162513162513163
+      "current_price": 1623.8,
+      "unrealized_pnl": 13950.999999999996,
+      "unrealized_pnl_pct": 13.990873990873986
     },
     {
       "sym": "ANANDRATHI",
@@ -102,9 +102,9 @@
       "sl_moved_to_cost": false,
       "sl_moved_to_t1": false,
       "highest_price": 2540,
-      "current_price": 2465,
-      "unrealized_pnl": -1640,
-      "unrealized_pnl_pct": -1.5968063872255487
+      "current_price": 2490,
+      "unrealized_pnl": -615,
+      "unrealized_pnl_pct": -0.5988023952095809
     },
     {
       "sym": "BOSCHLTD",
@@ -131,9 +131,9 @@
       "sl_moved_to_cost": false,
       "sl_moved_to_t1": false,
       "highest_price": 2900,
-      "current_price": 2805,
-      "unrealized_pnl": -3135,
-      "unrealized_pnl_pct": -3.2758620689655173
+      "current_price": 2855,
+      "unrealized_pnl": -1485,
+      "unrealized_pnl_pct": -1.5517241379310345
     },
     {
       "sym": "AUROPHARMA",
@@ -160,9 +160,9 @@
       "sl_moved_to_cost": false,
       "sl_moved_to_t1": false,
       "highest_price": 1948,
-      "current_price": 1948,
-      "unrealized_pnl": 0,
-      "unrealized_pnl_pct": 0
+      "current_price": 1922.6,
+      "unrealized_pnl": -482.6000000000017,
+      "unrealized_pnl_pct": -1.303901437371668
     }
   ],
   "closed_trades": [
@@ -809,6 +809,16 @@
       "realized_pnl": -45683.88,
       "unrealized_pnl": 8350,
       "open_positions_count": 4
+    },
+    {
+      "date": "2026-12-31",
+      "cash": 618765.2,
+      "invested": 335132,
+      "market_value": 346500.4,
+      "total_equity": 965265.6,
+      "realized_pnl": -45683.88,
+      "unrealized_pnl": 11368.4,
+      "open_positions_count": 4
     }
   ],
   "recent_events": [
@@ -1115,12 +1125,12 @@
       "minRsRating": 80,
       "maxHoldingDays": 15,
       "targetPct": 35,
-      "targetCapital": 336802.71,
-      "investedCapital": 298120,
-      "availableCapital": 1670.7099999999991,
-      "openPositions": 3,
+      "targetCapital": 337842.96,
+      "investedCapital": 335132,
+      "availableCapital": 2710.96,
+      "openPositions": 4,
       "openSlots": 1,
-      "utilizationPct": 88.5
+      "utilizationPct": 99.2
     },
     "sleeveB": {
       "id": "SLEEVE_B",
@@ -1131,9 +1141,9 @@
       "minRsRating": 65,
       "maxHoldingDays": 30,
       "targetPct": 35,
-      "targetCapital": 336802.71,
+      "targetCapital": 337842.96,
       "investedCapital": 0,
-      "availableCapital": 336802.71,
+      "availableCapital": 337842.96,
       "openPositions": 0,
       "openSlots": 3,
       "utilizationPct": 0
@@ -1145,16 +1155,16 @@
       "targetAllocPct": 20,
       "maxPositions": 0,
       "targetPct": 30,
-      "targetCapital": 288688.04,
+      "targetCapital": 289579.68,
       "status": "ACTIVE BUFFER"
     }
   },
   "quant_metrics": {
     "profitFactor": 0.4,
-    "sharpeRatio": -1.4,
-    "sortinoRatio": -1.53,
-    "maxDrawdownPct": 6.28,
-    "maxDrawdownValue": 65314.55,
+    "sharpeRatio": -1.95,
+    "sortinoRatio": -2.11,
+    "maxDrawdownPct": 7.44,
+    "maxDrawdownValue": 77321.99,
     "payoffRatio": 0.94,
     "expectancy": -4568.39,
     "totalGains": 30866.47,
@@ -1171,7 +1181,7 @@
     {
       "type": "DRAWDOWN_ALERT",
       "badge": "🛡️ CAPITAL_GUARD",
-      "text": "Portfolio drawdown reached 6.3%. Review position sizing and macro-regime filters."
+      "text": "Portfolio drawdown reached 7.4%. Review position sizing and macro-regime filters."
     }
   ]
 }

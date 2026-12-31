@@ -1,28 +1,15 @@
 [
   {
-    "sym": "RELINFRA",
-    "name": "Reliance Infrastructure",
-    "ind": "Power",
-    "triggerDate": "2026-12-01",
-    "triggerPrice": 53.78,
-    "maxPrice": 65.59,
-    "currentPrice": 51.51,
-    "gainPct": -4.22,
-    "maxGainPct": 21.96,
-    "volRatioAtTrigger": 0.34,
-    "rsRatingAtTrigger": 35
-  },
-  {
     "sym": "GLAXO",
     "name": "GlaxoSmithKline Pharma",
     "ind": "Healthcare",
     "triggerDate": "2026-12-03",
     "triggerPrice": 2980.1,
     "maxPrice": 2985.1,
-    "currentPrice": 2872.3,
+    "currentPrice": 2898.8,
     "volRatioAtTrigger": 0.69,
     "rsRatingAtTrigger": 47,
-    "gainPct": -3.62,
+    "gainPct": -2.73,
     "maxGainPct": 0.17
   },
   {
@@ -32,10 +19,10 @@
     "triggerDate": "2026-12-07",
     "triggerPrice": 2985.1,
     "maxPrice": 2985.1,
-    "currentPrice": 2872.3,
+    "currentPrice": 2898.8,
     "volRatioAtTrigger": 0.55,
     "rsRatingAtTrigger": 48,
-    "gainPct": -3.78,
+    "gainPct": -2.89,
     "maxGainPct": 0
   },
   {
@@ -45,10 +32,10 @@
     "triggerDate": "2026-12-07",
     "triggerPrice": 4503.9,
     "maxPrice": 4709.8,
-    "currentPrice": 4450.1,
+    "currentPrice": 4390.5,
     "volRatioAtTrigger": 2.21,
     "rsRatingAtTrigger": 77,
-    "gainPct": -1.19,
+    "gainPct": -2.52,
     "maxGainPct": 4.57
   },
   {
@@ -58,10 +45,10 @@
     "triggerDate": "2026-12-09",
     "triggerPrice": 52.96,
     "maxPrice": 52.96,
-    "currentPrice": 49.38,
+    "currentPrice": 49.46,
     "volRatioAtTrigger": 3.94,
     "rsRatingAtTrigger": 37,
-    "gainPct": -6.76,
+    "gainPct": -6.61,
     "maxGainPct": 0
   },
   {
@@ -71,10 +58,10 @@
     "triggerDate": "2026-12-11",
     "triggerPrice": 1638,
     "maxPrice": 1638,
-    "currentPrice": 1577,
+    "currentPrice": 1589.1,
     "volRatioAtTrigger": 1.18,
     "rsRatingAtTrigger": 61,
-    "gainPct": -3.72,
+    "gainPct": -2.99,
     "maxGainPct": 0
   },
   {
@@ -84,10 +71,10 @@
     "triggerDate": "2026-12-15",
     "triggerPrice": 4476.1,
     "maxPrice": 4709.8,
-    "currentPrice": 4450.1,
+    "currentPrice": 4390.5,
     "volRatioAtTrigger": 0.95,
     "rsRatingAtTrigger": 72,
-    "gainPct": -0.58,
+    "gainPct": -1.91,
     "maxGainPct": 5.22
   },
   {
@@ -97,10 +84,10 @@
     "triggerDate": "2026-12-15",
     "triggerPrice": 1518.3,
     "maxPrice": 1589.5,
-    "currentPrice": 1513.5,
+    "currentPrice": 1508.3,
     "volRatioAtTrigger": 0.34,
     "rsRatingAtTrigger": 61,
-    "gainPct": -0.32,
+    "gainPct": -0.66,
     "maxGainPct": 4.69
   },
   {
@@ -110,10 +97,10 @@
     "triggerDate": "2026-12-17",
     "triggerPrice": 1520.5,
     "maxPrice": 1589.5,
-    "currentPrice": 1513.5,
+    "currentPrice": 1508.3,
     "volRatioAtTrigger": 0.63,
     "rsRatingAtTrigger": 57,
-    "gainPct": -0.46,
+    "gainPct": -0.8,
     "maxGainPct": 4.54
   },
   {
@@ -123,10 +110,10 @@
     "triggerDate": "2026-12-17",
     "triggerPrice": 869.35,
     "maxPrice": 869.35,
-    "currentPrice": 803.65,
+    "currentPrice": 813.5,
     "volRatioAtTrigger": 0.61,
     "rsRatingAtTrigger": 61,
-    "gainPct": -7.56,
+    "gainPct": -6.42,
     "maxGainPct": 0
   },
   {
@@ -136,10 +123,10 @@
     "triggerDate": "2026-12-18",
     "triggerPrice": 1186.05,
     "maxPrice": 1186.05,
-    "currentPrice": 1137.75,
+    "currentPrice": 1151.7,
     "volRatioAtTrigger": 1.09,
     "rsRatingAtTrigger": 67,
-    "gainPct": -4.07,
+    "gainPct": -2.9,
     "maxGainPct": 0
   },
   {
@@ -149,10 +136,10 @@
     "triggerDate": "2026-12-18",
     "triggerPrice": 369.75,
     "maxPrice": 393.2,
-    "currentPrice": 372.1,
+    "currentPrice": 371.75,
     "volRatioAtTrigger": 3.06,
     "rsRatingAtTrigger": 64,
-    "gainPct": 0.64,
+    "gainPct": 0.54,
     "maxGainPct": 6.34
   },
   {
@@ -162,10 +149,10 @@
     "triggerDate": "2026-12-22",
     "triggerPrice": 1176.45,
     "maxPrice": 1182.7,
-    "currentPrice": 1137.75,
+    "currentPrice": 1151.7,
     "volRatioAtTrigger": 0.39,
     "rsRatingAtTrigger": 53,
-    "gainPct": -3.29,
+    "gainPct": -2.1,
     "maxGainPct": 0.53
   },
   {
@@ -175,10 +162,10 @@
     "triggerDate": "2026-12-24",
     "triggerPrice": 963,
     "maxPrice": 963,
-    "currentPrice": 899.1,
+    "currentPrice": 924.7,
     "volRatioAtTrigger": 7.38,
     "rsRatingAtTrigger": 37,
-    "gainPct": -6.64,
+    "gainPct": -3.98,
     "maxGainPct": 0
   },
   {
@@ -188,10 +175,101 @@
     "triggerDate": "2026-12-24",
     "triggerPrice": 51.33,
     "maxPrice": 51.33,
-    "currentPrice": 49.38,
+    "currentPrice": 49.46,
     "volRatioAtTrigger": 68.4,
     "rsRatingAtTrigger": 45,
-    "gainPct": -3.8,
+    "gainPct": -3.64,
+    "maxGainPct": 0
+  },
+  {
+    "sym": "TATACONSUM",
+    "name": "Tata Consumer",
+    "ind": "FMCG",
+    "triggerDate": "2026-12-31",
+    "triggerPrice": 1083.1,
+    "maxPrice": 1083.1,
+    "currentPrice": 1083.1,
+    "volRatioAtTrigger": 0.93,
+    "rsRatingAtTrigger": 66,
+    "gainPct": 0,
+    "maxGainPct": 0
+  },
+  {
+    "sym": "HDFCAMC",
+    "name": "HDFC AMC",
+    "ind": "Financial Services",
+    "triggerDate": "2026-12-31",
+    "triggerPrice": 2686.3,
+    "maxPrice": 2686.3,
+    "currentPrice": 2686.3,
+    "volRatioAtTrigger": 0.45,
+    "rsRatingAtTrigger": 56,
+    "gainPct": 0,
+    "maxGainPct": 0
+  },
+  {
+    "sym": "PIDILITIND",
+    "name": "Pidilite",
+    "ind": "Chemicals",
+    "triggerDate": "2026-12-31",
+    "triggerPrice": 1589.1,
+    "maxPrice": 1589.1,
+    "currentPrice": 1589.1,
+    "volRatioAtTrigger": 0.26,
+    "rsRatingAtTrigger": 44,
+    "gainPct": 0,
+    "maxGainPct": 0
+  },
+  {
+    "sym": "ALKEM",
+    "name": "Alkem Labs",
+    "ind": "Healthcare",
+    "triggerDate": "2026-12-31",
+    "triggerPrice": 5304.5,
+    "maxPrice": 5304.5,
+    "currentPrice": 5304.5,
+    "volRatioAtTrigger": 1.14,
+    "rsRatingAtTrigger": 59,
+    "gainPct": 0,
+    "maxGainPct": 0
+  },
+  {
+    "sym": "DODLA",
+    "name": "Dodla Dairy",
+    "ind": "FMCG",
+    "triggerDate": "2026-12-31",
+    "triggerPrice": 1098.6,
+    "maxPrice": 1098.6,
+    "currentPrice": 1098.6,
+    "volRatioAtTrigger": 1.22,
+    "rsRatingAtTrigger": 67,
+    "gainPct": 0,
+    "maxGainPct": 0
+  },
+  {
+    "sym": "GLAXO",
+    "name": "GlaxoSmithKline Pharma",
+    "ind": "Healthcare",
+    "triggerDate": "2026-12-31",
+    "triggerPrice": 2898.8,
+    "maxPrice": 2898.8,
+    "currentPrice": 2898.8,
+    "volRatioAtTrigger": 0.56,
+    "rsRatingAtTrigger": 46,
+    "gainPct": 0,
+    "maxGainPct": 0
+  },
+  {
+    "sym": "JUBLPHARMA",
+    "name": "Jubilant Pharmova",
+    "ind": "Healthcare",
+    "triggerDate": "2026-12-31",
+    "triggerPrice": 1151.7,
+    "maxPrice": 1151.7,
+    "currentPrice": 1151.7,
+    "volRatioAtTrigger": 0.2,
+    "rsRatingAtTrigger": 47,
+    "gainPct": 0,
     "maxGainPct": 0
   }
 ]
