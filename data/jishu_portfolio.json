@@ -2,20 +2,20 @@
   "bot_name": "Jishu",
   "version": "3.0.0",
   "created_at": "2026-10-01T09:15:00.000Z",
-  "last_updated": "2026-12-31T20:53:44.161Z",
+  "last_updated": "2027-01-01T21:16:55.407Z",
   "account": {
     "initial_capital": 1000000,
     "cash": 618765.1978750001,
     "invested_capital": 335132,
-    "total_equity": 965265.6,
+    "total_equity": 965549,
     "realized_pnl": -45683.87774999997,
-    "unrealized_pnl": 11368.4,
+    "unrealized_pnl": 11651.8,
     "win_rate": 30,
     "total_trades": 10,
     "winning_trades": 3,
     "losing_trades": 7,
     "total_costs": 1954.7021249999998,
-    "market_value": 346500.4
+    "market_value": 346783.8
   },
   "settings": {
     "max_positions": 10,
@@ -73,9 +73,9 @@
       "sl_moved_to_cost": true,
       "sl_moved_to_t1": true,
       "highest_price": 1674,
-      "current_price": 1623.8,
-      "unrealized_pnl": 13950.999999999996,
-      "unrealized_pnl_pct": 13.990873990873986
+      "current_price": 1627.4,
+      "unrealized_pnl": 14203.000000000007,
+      "unrealized_pnl_pct": 14.243594243594249
     },
     {
       "sym": "ANANDRATHI",
@@ -102,9 +102,9 @@
       "sl_moved_to_cost": false,
       "sl_moved_to_t1": false,
       "highest_price": 2540,
-      "current_price": 2490,
-      "unrealized_pnl": -615,
-      "unrealized_pnl_pct": -0.5988023952095809
+      "current_price": 2475,
+      "unrealized_pnl": -1230,
+      "unrealized_pnl_pct": -1.1976047904191618
     },
     {
       "sym": "BOSCHLTD",
@@ -131,9 +131,9 @@
       "sl_moved_to_cost": false,
       "sl_moved_to_t1": false,
       "highest_price": 2900,
-      "current_price": 2855,
-      "unrealized_pnl": -1485,
-      "unrealized_pnl_pct": -1.5517241379310345
+      "current_price": 2880,
+      "unrealized_pnl": -660,
+      "unrealized_pnl_pct": -0.6896551724137931
     },
     {
       "sym": "AUROPHARMA",
@@ -160,9 +160,9 @@
       "sl_moved_to_cost": false,
       "sl_moved_to_t1": false,
       "highest_price": 1948,
-      "current_price": 1922.6,
-      "unrealized_pnl": -482.6000000000017,
-      "unrealized_pnl_pct": -1.303901437371668
+      "current_price": 1913.2,
+      "unrealized_pnl": -661.1999999999991,
+      "unrealized_pnl_pct": -1.7864476386036938
     }
   ],
   "closed_trades": [
@@ -819,6 +819,16 @@
       "realized_pnl": -45683.88,
       "unrealized_pnl": 11368.4,
       "open_positions_count": 4
+    },
+    {
+      "date": "2027-01-01",
+      "cash": 618765.2,
+      "invested": 335132,
+      "market_value": 346783.8,
+      "total_equity": 965549,
+      "realized_pnl": -45683.88,
+      "unrealized_pnl": 11651.8,
+      "open_positions_count": 4
     }
   ],
   "recent_events": [
@@ -1125,9 +1135,9 @@
       "minRsRating": 80,
       "maxHoldingDays": 15,
       "targetPct": 35,
-      "targetCapital": 337842.96,
+      "targetCapital": 337942.15,
       "investedCapital": 335132,
-      "availableCapital": 2710.96,
+      "availableCapital": 2810.15,
       "openPositions": 4,
       "openSlots": 1,
       "utilizationPct": 99.2
@@ -1141,9 +1151,9 @@
       "minRsRating": 65,
       "maxHoldingDays": 30,
       "targetPct": 35,
-      "targetCapital": 337842.96,
+      "targetCapital": 337942.15,
       "investedCapital": 0,
-      "availableCapital": 337842.96,
+      "availableCapital": 337942.15,
       "openPositions": 0,
       "openSlots": 3,
       "utilizationPct": 0
@@ -1155,14 +1165,14 @@
       "targetAllocPct": 20,
       "maxPositions": 0,
       "targetPct": 30,
-      "targetCapital": 289579.68,
+      "targetCapital": 289664.7,
       "status": "ACTIVE BUFFER"
     }
   },
   "quant_metrics": {
     "profitFactor": 0.4,
-    "sharpeRatio": -1.95,
-    "sortinoRatio": -2.11,
+    "sharpeRatio": -1.81,
+    "sortinoRatio": -1.96,
     "maxDrawdownPct": 7.44,
     "maxDrawdownValue": 77321.99,
     "payoffRatio": 0.94,
